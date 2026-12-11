@@ -30,10 +30,9 @@ Languages: Thai, English
 <br><br>
 <a href="https://thedreambook.github.io/blog" target="_blank"> thedreambook.github.io - software engineering knowledge web blog. </a>
 <br><br>
-<a href="https://github.com/wuttinanhi/car-parking-reservation-2025" target="_blank">
-Car Parking Reservation - Android App (React Native) for parking lot reservation. 
+<a href="https://github.com/wuttinanhi/carpark2026" target="_blank">
+Car parking reservation app (React-Native) with Admin API (Django) & Dashboard (React)
 </a>
 <br><br>
 <a href="https://drive.google.com/drive/folders/1kHR4F8TNpIwp2yKbeCx9eDPKXGF12QZZ?usp=sharing" target="_blank">Image Classification Model for Plastic Garbage - Plastic type classifier model using the YOLOv4 with CIRA CORE. (University project) </a>
 <br><br>
-
